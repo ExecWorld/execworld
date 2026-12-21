@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://execworld.github.io/"><b>Project page</b></a> ·
-  <a href="https://execworld.github.io/assets/ExecWorld.pdf">Paper (PDF)</a>
+  <a href="https://execworld.github.io/assets/ExecWorld.pdf">Paper (PDF)</a> ·
+  <a href="https://arxiv.org/abs/2612.31059">arXiv</a>
 </p>
 
 Given an embodied manipulation video, **ExecWorld** builds a simulation environment, configures the robot, and generates manipulation policies.
@@ -27,11 +28,14 @@ Given an embodied manipulation video, **ExecWorld** builds a simulation environm
 ## Citation
 
 ```bibtex
-@article{execworld2026,
-  title   = {ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback},
-  author  = {Wang, Zikai and Zhang, Zhilu and Ma, Zhixiong and Zhang, Hongzhi and Li, Hui and Zuo, Wangmeng},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+@misc{wang2026execworld,
+  title         = {ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback},
+  author        = {Zikai Wang and Zhilu Zhang and Zhixiong Ma and Hongzhi Zhang and Hui Li and Wangmeng Zuo},
+  year          = {2026},
+  eprint        = {2612.31059},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  url           = {https://arxiv.org/abs/2612.31059}
 }
 ```
 
